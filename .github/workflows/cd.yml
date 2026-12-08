@@ -1,0 +1,94 @@
+# CD：在 main 上打 v* 标签（比如 v3）时，自动部署到 AKS
+#   git tag v3 && git push origin v3
+#
+# 流程：检查 tag 在 main 上 → 测试 → 用 OIDC 登录 Azure（无密码）
+#       → 构建镜像 recipe-app:v3 → 安全扫描 → 推送到 ACR → kubectl 部署 → 等待滚动更新完成
+name: CD
+
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  id-token: write    # 允许向 GitHub 申请 OIDC 令牌（拿去换 Azure 令牌）
+  contents: read
+
+concurrency:         # 同一时间只跑一个部署，后来的排队，不会互相打断
+  group: deploy-production
+  cancel-in-progress: false
+
+env:
+  TAG: ${{ github.ref_name }}                                   # 例如 v3
+  IMAGE: ${{ vars.ACR_NAME }}.azurecr.io/recipe-app:${{ github.ref_name }}
+
+jobs:
+  deploy:
+    name: 部署 ${{ github.ref_name }} 到 AKS
+    runs-on: ubuntu-latest
+    environment: production   # 必须和 Azure 联合凭据里的 subject（environment:production）一致
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0      # 拉完整历史，下一步才能判断 tag 是否在 main 上
+
+      - name: 检查 tag 指向的提交已经合并到 main
+        run: |
+          git fetch origin main
+          if ! git merge-base --is-ancestor "$GITHUB_SHA" origin/main; then
+            echo "::error::$TAG 不在 main 分支上。只能给已合并到 main 的提交打发布 tag。"
+            exit 1
+          fi
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 单元测试
+        run: python -m unittest discover -s tests -v
+
+      - name: 登录 Azure（OIDC，无密码）
+        uses: azure/login@v2
+        with:
+          client-id: ${{ vars.AZURE_CLIENT_ID }}
+          tenant-id: ${{ vars.AZURE_TENANT_ID }}
+          subscription-id: ${{ vars.AZURE_SUBSCRIPTION_ID }}
+
+      - name: 构建镜像
+        run: docker build -t "$IMAGE" ./app   # runner 是 amd64，和 AKS 节点架构一致
+
+      - name: 镜像安全扫描（Grype）
+        uses: anchore/scan-action@v6
+        with:
+          image: ${{ env.IMAGE }}
+          severity-cutoff: high
+          only-fixed: true
+          fail-build: true
+          output-format: table
+
+      - name: 推送到 ACR（需要 AcrPush 角色）
+        run: |
+          az acr login --name "${{ vars.ACR_NAME }}"
+          docker push "$IMAGE"
+
+      - name: 获取 AKS 凭据（需要 Cluster User 角色）
+        run: |
+          az aks get-credentials \
+            --resource-group "${{ vars.AKS_RESOURCE_GROUP }}" \
+            --name "${{ vars.AKS_NAME }}" \
+            --overwrite-existing
+
+      - name: 部署（替换 k8s.yaml 里的占位符后 apply）
+        run: |
+          sed -e "s/__ACR__/${{ vars.ACR_NAME }}/g" -e "s/__TAG__/$TAG/g" k8s.yaml > rendered.yaml
+          echo "----- 本次部署的清单 -----"
+          cat rendered.yaml
+          kubectl apply -f rendered.yaml
+
+      - name: 等待滚动更新完成（失败则流水线变红）
+        run: kubectl rollout status deployment/recipe-app --timeout=180s
+
+      - name: 部署结果
+        run: |
+          kubectl get pods -l app=recipe-app -o wide
+          IP=$(kubectl get svc recipe-app -o jsonpath='{.status.loadBalancer.ingress[0].ip}')
+          echo "### ✅ $TAG 已部署：http://$IP" >> "$GITHUB_STEP_SUMMARY"
