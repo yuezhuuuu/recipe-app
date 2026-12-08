@@ -1,5 +1,8 @@
-# 部署到 Azure AKS 用的清单
-# __ACR__ 会在部署时替换成你的 Azure 镜像仓库名（第 4 步会讲）
+# 部署到 Azure AKS 用的清单（模板）
+# 两个占位符由 CD 流水线（.github/workflows/cd.yml）在部署时替换：
+#   __ACR__  → Azure 镜像仓库名（来自 GitHub 变量 ACR_NAME）
+#   __TAG__  → 版本号 = git tag，比如 v3
+# 不要在这里手写版本号：打 tag 就是发版本。
 apiVersion: apps/v1
 kind: Deployment
 metadata:
@@ -16,12 +19,12 @@ spec:
     spec:
       containers:
         - name: recipe-app
-          image: __ACR__.azurecr.io/recipe-app:v2
+          image: __ACR__.azurecr.io/recipe-app:__TAG__
           ports:
             - containerPort: 8080
           env:
             - name: APP_VERSION
-              value: "v2"
+              value: "__TAG__"
           resources:
             requests: { cpu: 50m, memory: 64Mi }
             limits:   { cpu: 250m, memory: 128Mi }
