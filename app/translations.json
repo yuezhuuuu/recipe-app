@@ -1,0 +1,242 @@
+{
+  "1": {
+    "en": {"name": "Tomato & Egg Stir-fry",
+      "ingredients": ["2 tomatoes", "3 eggs", "Chopped scallion", "1 tsp sugar", "Salt to taste", "2 tbsp cooking oil"],
+      "steps": ["Cut tomatoes into wedges; beat eggs with a pinch of salt.", "Heat oil, scramble the eggs until just set, then remove.", "Add a little more oil and stir-fry the tomatoes until juicy.", "Season with sugar and salt, return the eggs and toss.", "Sprinkle with scallion and serve."]},
+    "de": {"name": "Tomaten-Rührei aus dem Wok",
+      "ingredients": ["2 Tomaten", "3 Eier", "Frühlingszwiebel, gehackt", "1 TL Zucker", "Salz nach Geschmack", "2 EL Speiseöl"],
+      "steps": ["Tomaten in Spalten schneiden, Eier mit etwas Salz verquirlen.", "Öl erhitzen, Eier stocken lassen und herausnehmen.", "Etwas Öl nachgeben und die Tomaten anbraten, bis sie Saft ziehen.", "Mit Zucker und Salz würzen, Eier zurückgeben und schwenken.", "Mit Frühlingszwiebeln bestreuen und servieren."]}
+  },
+  "2": {
+    "en": {"name": "Kung Pao Chicken",
+      "ingredients": ["300 g chicken thigh", "50 g peanuts", "6 dried chilies", "1 tsp Sichuan peppercorns", "Scallion pieces", "1 tbsp light soy sauce", "1 tbsp vinegar", "1 tbsp sugar", "1 tsp cornstarch"],
+      "steps": ["Dice the chicken and marinate with soy sauce and cornstarch for 10 min.", "Mix the sauce: soy sauce, vinegar, sugar, cornstarch and a little water.", "Fry peppercorns and dried chilies over low heat until fragrant.", "Add the chicken and stir-fry over high heat until it turns white.", "Add scallion and the sauce, toss until glossy, then fold in peanuts."]},
+    "de": {"name": "Kung-Pao-Hähnchen",
+      "ingredients": ["300 g Hähnchenschenkel", "50 g Erdnüsse", "6 getrocknete Chilis", "1 TL Sichuan-Pfeffer", "Frühlingszwiebel in Stücken", "1 EL helle Sojasauce", "1 EL Essig", "1 EL Zucker", "1 TL Speisestärke"],
+      "steps": ["Hähnchen würfeln und 10 Min. mit Sojasauce und Stärke marinieren.", "Sauce anrühren: Sojasauce, Essig, Zucker, Stärke und etwas Wasser.", "Pfeffer und Chilis bei kleiner Hitze anrösten.", "Hähnchen zugeben und bei starker Hitze anbraten.", "Frühlingszwiebeln und Sauce zugeben, glasieren und Erdnüsse unterheben."]}
+  },
+  "3": {
+    "en": {"name": "Mapo Tofu",
+      "ingredients": ["1 box soft tofu", "80 g ground beef", "1 tbsp Pixian chili bean paste", "Ground Sichuan pepper", "Minced garlic", "Cornstarch slurry", "Chopped scallion"],
+      "steps": ["Cube the tofu and blanch in salted boiling water for 1 min.", "Fry the ground beef until crisp.", "Add bean paste and garlic and fry until the oil turns red.", "Add half a bowl of water and the tofu, simmer for 3 min.", "Thicken with slurry, finish with Sichuan pepper and scallion."]},
+    "de": {"name": "Mapo-Tofu",
+      "ingredients": ["1 Packung Seidentofu", "80 g Rinderhack", "1 EL Pixian-Bohnenpaste", "Gemahlener Sichuan-Pfeffer", "Gehackter Knoblauch", "Angerührte Speisestärke", "Frühlingszwiebel"],
+      "steps": ["Tofu würfeln und 1 Min. in Salzwasser blanchieren.", "Hackfleisch knusprig anbraten.", "Bohnenpaste und Knoblauch zugeben, bis das Öl rot wird.", "Eine halbe Tasse Wasser und Tofu zugeben, 3 Min. köcheln.", "Mit Stärke binden, mit Pfeffer und Frühlingszwiebeln bestreuen."]}
+  },
+  "4": {
+    "en": {"name": "Red-braised Pork Belly",
+      "ingredients": ["500 g pork belly", "30 g rock sugar", "2 tbsp light soy sauce", "1 tbsp dark soy sauce", "2 tbsp Shaoxing wine", "3 slices ginger", "2 star anise"],
+      "steps": ["Cut the pork into cubes, blanch from cold water and drain.", "Melt rock sugar over low heat to caramel, add pork and coat.", "Add wine, both soy sauces, ginger and star anise.", "Cover with hot water and braise gently for 60 min.", "Reduce over high heat until thick and glossy."]},
+    "de": {"name": "Rot geschmorter Schweinebauch",
+      "ingredients": ["500 g Schweinebauch", "30 g Kandiszucker", "2 EL helle Sojasauce", "1 EL dunkle Sojasauce", "2 EL Shaoxing-Wein", "3 Scheiben Ingwer", "2 Sternanis"],
+      "steps": ["Fleisch würfeln, in kaltem Wasser aufkochen und abgießen.", "Zucker bei kleiner Hitze karamellisieren, Fleisch darin wenden.", "Wein, beide Sojasaucen, Ingwer und Sternanis zugeben.", "Mit heißem Wasser bedecken und 60 Min. schmoren.", "Bei starker Hitze sämig und glänzend einkochen."]}
+  },
+  "5": {
+    "en": {"name": "Shrimp & Broccoli Stir-fry",
+      "ingredients": ["1 head broccoli", "200 g peeled shrimp", "Minced garlic", "Salt to taste", "1 tsp oyster sauce", "A little cornstarch"],
+      "steps": ["Cut broccoli into florets, blanch 1 min and cool.", "Toss shrimp with salt and cornstarch.", "Fry garlic, then shrimp until pink.", "Add broccoli and oyster sauce and toss.", "Season with salt and serve."]},
+    "de": {"name": "Garnelen mit Brokkoli",
+      "ingredients": ["1 Brokkoli", "200 g Garnelen, geschält", "Gehackter Knoblauch", "Salz nach Geschmack", "1 TL Austernsauce", "Etwas Speisestärke"],
+      "steps": ["Brokkoli in Röschen teilen, 1 Min. blanchieren und abschrecken.", "Garnelen mit Salz und Stärke vermengen.", "Knoblauch anbraten, Garnelen zugeben, bis sie rosa sind.", "Brokkoli und Austernsauce unterschwenken.", "Mit Salz abschmecken und servieren."]}
+  },
+  "6": {
+    "en": {"name": "Stone-pot Bibimbap",
+      "ingredients": ["1 bowl cooked rice", "100 g ground beef", "1 bunch spinach", "1 handful bean sprouts", "½ carrot", "1 egg", "1 tbsp gochujang", "Sesame oil"],
+      "steps": ["Blanch spinach and sprouts separately; dress with sesame oil and salt.", "Sauté julienned carrot; cook the beef.", "Brush the stone pot with sesame oil and add the rice.", "Arrange toppings on top with a fried egg in the middle.", "Heat until a crust forms; mix in gochujang and enjoy."]},
+    "de": {"name": "Bibimbap im Steintopf",
+      "ingredients": ["1 Schale gekochter Reis", "100 g Rinderhack", "1 Bund Spinat", "1 Handvoll Sojasprossen", "½ Karotte", "1 Ei", "1 EL Gochujang", "Sesamöl"],
+      "steps": ["Spinat und Sprossen getrennt blanchieren, mit Sesamöl und Salz anmachen.", "Karottenstreifen andünsten, Hackfleisch garen.", "Steintopf mit Sesamöl auspinseln, Reis einfüllen.", "Beilagen darauf verteilen, Spiegelei in die Mitte.", "Erhitzen, bis sich eine Kruste bildet; mit Gochujang vermischen."]}
+  },
+  "7": {
+    "en": {"name": "Kimchi Fried Rice",
+      "ingredients": ["1 bowl day-old rice", "100 g kimchi", "50 g spam or bacon", "1 egg", "1 tsp gochujang", "Shredded seaweed"],
+      "steps": ["Chop kimchi and spam into small pieces.", "Fry the spam until fragrant, add kimchi and cook until soft.", "Add rice and gochujang and stir-fry over high heat.", "Top with a runny fried egg.", "Sprinkle with seaweed."]},
+    "de": {"name": "Kimchi-Bratreis",
+      "ingredients": ["1 Schale Reis vom Vortag", "100 g Kimchi", "50 g Frühstücksfleisch oder Speck", "1 Ei", "1 TL Gochujang", "Seetang-Streifen"],
+      "steps": ["Kimchi und Fleisch klein schneiden.", "Fleisch anbraten, Kimchi zugeben und weich dünsten.", "Reis und Gochujang zugeben und scharf anbraten.", "Mit einem Spiegelei mit flüssigem Eigelb belegen.", "Mit Seetang bestreuen."]}
+  },
+  "8": {
+    "en": {"name": "Soybean Paste Stew",
+      "ingredients": ["2 tbsp doenjang", "½ block tofu", "½ zucchini", "1 potato", "½ onion", "1 green chili", "500 ml anchovy stock"],
+      "steps": ["Cut potato, zucchini, onion and tofu into chunks.", "Bring stock to a boil and dissolve the doenjang.", "Cook the potato for 5 min.", "Add the remaining vegetables and tofu, cook 8 min.", "Add sliced chili and serve."]},
+    "de": {"name": "Sojabohnenpasten-Eintopf",
+      "ingredients": ["2 EL Doenjang", "½ Block Tofu", "½ Zucchini", "1 Kartoffel", "½ Zwiebel", "1 grüne Chili", "500 ml Sardellenbrühe"],
+      "steps": ["Kartoffel, Zucchini, Zwiebel und Tofu würfeln.", "Brühe aufkochen und die Paste darin auflösen.", "Kartoffeln 5 Min. kochen.", "Restliches Gemüse und Tofu zugeben, 8 Min. kochen.", "Chiliringe zugeben und servieren."]}
+  },
+  "9": {
+    "en": {"name": "Bulgogi",
+      "ingredients": ["300 g thinly sliced beef", "½ onion", "½ pear", "3 tbsp soy sauce", "1 tbsp sugar", "1 tbsp minced garlic", "1 tbsp sesame oil", "Sesame seeds"],
+      "steps": ["Grate the pear and mix with soy sauce, sugar, garlic and sesame oil.", "Marinate the beef for 30 min.", "Line the pan with sliced onion.", "Add the beef and stir-fry quickly over high heat.", "Sprinkle with sesame; wrap in lettuce to eat."]},
+    "de": {"name": "Bulgogi",
+      "ingredients": ["300 g dünn geschnittenes Rindfleisch", "½ Zwiebel", "½ Birne", "3 EL Sojasauce", "1 EL Zucker", "1 EL gehackter Knoblauch", "1 EL Sesamöl", "Sesam"],
+      "steps": ["Birne reiben und mit Sojasauce, Zucker, Knoblauch und Sesamöl mischen.", "Rindfleisch 30 Min. darin marinieren.", "Zwiebelstreifen in die Pfanne legen.", "Fleisch zugeben und bei starker Hitze kurz braten.", "Mit Sesam bestreuen, in Salatblättern genießen."]}
+  },
+  "10": {
+    "en": {"name": "Japchae (Glass Noodles)",
+      "ingredients": ["150 g sweet potato noodles", "1 bunch spinach", "½ carrot", "4 shiitake mushrooms", "½ onion", "3 tbsp soy sauce", "1 tbsp sugar", "2 tbsp sesame oil"],
+      "steps": ["Boil noodles until soft, cut shorter, toss with sesame oil and soy sauce.", "Julienne vegetables and mushrooms; sauté each separately.", "Blanch spinach and squeeze dry.", "Combine everything with soy sauce, sugar and sesame oil.", "Mix well and sprinkle with sesame."]},
+    "de": {"name": "Japchae (Glasnudeln)",
+      "ingredients": ["150 g Süßkartoffel-Glasnudeln", "1 Bund Spinat", "½ Karotte", "4 Shiitake-Pilze", "½ Zwiebel", "3 EL Sojasauce", "1 EL Zucker", "2 EL Sesamöl"],
+      "steps": ["Nudeln weich kochen, kürzen und mit Sesamöl und Sojasauce mischen.", "Gemüse und Pilze in Streifen schneiden und einzeln anbraten.", "Spinat blanchieren und ausdrücken.", "Alles mit Sojasauce, Zucker und Sesamöl vermengen.", "Gut durchmischen und mit Sesam bestreuen."]}
+  },
+  "11": {
+    "en": {"name": "French Onion Soup",
+      "ingredients": ["4 onions", "40 g butter", "1 L beef stock", "100 ml white wine", "4 slices baguette", "80 g Gruyère", "Thyme"],
+      "steps": ["Slice onions and cook in butter over low heat for 40 min until caramelized.", "Deglaze with white wine and let the alcohol cook off.", "Add stock and thyme, simmer 15 min.", "Ladle into ovenproof bowls, top with baguette and cheese.", "Bake at 200 °C until golden and bubbling."]},
+    "de": {"name": "Französische Zwiebelsuppe",
+      "ingredients": ["4 Zwiebeln", "40 g Butter", "1 l Rinderbrühe", "100 ml Weißwein", "4 Scheiben Baguette", "80 g Greyerzer", "Thymian"],
+      "steps": ["Zwiebeln in Ringe schneiden und 40 Min. in Butter karamellisieren.", "Mit Weißwein ablöschen und einkochen.", "Brühe und Thymian zugeben, 15 Min. köcheln.", "In ofenfeste Schalen füllen, mit Baguette und Käse belegen.", "Bei 200 °C goldbraun überbacken."]}
+  },
+  "12": {
+    "en": {"name": "Ratatouille",
+      "ingredients": ["1 eggplant", "1 zucchini", "2 bell peppers", "3 tomatoes", "1 onion", "3 garlic cloves", "Olive oil", "1 tsp herbes de Provence"],
+      "steps": ["Cut all vegetables into similar-sized pieces.", "Sauté onion and garlic in olive oil.", "Add peppers, eggplant and zucchini in turn.", "Add tomatoes and herbs, simmer 35 min.", "Season with salt and pepper; serve warm or cold."]},
+    "de": {"name": "Ratatouille",
+      "ingredients": ["1 Aubergine", "1 Zucchini", "2 Paprika", "3 Tomaten", "1 Zwiebel", "3 Knoblauchzehen", "Olivenöl", "1 TL Kräuter der Provence"],
+      "steps": ["Alles Gemüse in gleich große Stücke schneiden.", "Zwiebel und Knoblauch in Olivenöl andünsten.", "Paprika, Aubergine und Zucchini nacheinander zugeben.", "Tomaten und Kräuter zugeben, 35 Min. schmoren.", "Mit Salz und Pfeffer abschmecken; warm oder kalt servieren."]}
+  },
+  "13": {
+    "en": {"name": "Quiche Lorraine",
+      "ingredients": ["1 sheet shortcrust pastry", "150 g bacon", "3 eggs", "200 ml cream", "100 ml milk", "60 g Gruyère", "Nutmeg"],
+      "steps": ["Line a tart tin with pastry, prick and blind-bake at 180 °C for 10 min.", "Dice and fry the bacon until lightly crisp.", "Whisk eggs, cream, milk, salt and nutmeg.", "Scatter bacon and cheese in the crust and pour in the custard.", "Bake at 180 °C for 30 min until set and golden."]},
+    "de": {"name": "Quiche Lorraine",
+      "ingredients": ["1 Mürbeteig", "150 g Speck", "3 Eier", "200 ml Sahne", "100 ml Milch", "60 g Greyerzer", "Muskatnuss"],
+      "steps": ["Form mit Teig auslegen, einstechen und 10 Min. bei 180 °C blind backen.", "Speck würfeln und leicht knusprig braten.", "Eier, Sahne, Milch, Salz und Muskat verquirlen.", "Speck und Käse auf dem Boden verteilen, Eiermasse darübergießen.", "Bei 180 °C 30 Min. goldgelb backen."]}
+  },
+  "14": {
+    "en": {"name": "Salade Niçoise",
+      "ingredients": ["1 head lettuce", "1 can tuna", "2 eggs", "100 g green beans", "4 baby potatoes", "8 cherry tomatoes", "10 black olives", "Dijon vinaigrette"],
+      "steps": ["Boil eggs for 8 min and halve.", "Boil and quarter potatoes; blanch the beans.", "Lay lettuce on a platter.", "Arrange potatoes, beans, tomatoes, olives, tuna and eggs.", "Drizzle with vinaigrette."]},
+    "de": {"name": "Salade Niçoise",
+      "ingredients": ["1 Kopfsalat", "1 Dose Thunfisch", "2 Eier", "100 g grüne Bohnen", "4 kleine Kartoffeln", "8 Kirschtomaten", "10 schwarze Oliven", "Dijon-Vinaigrette"],
+      "steps": ["Eier 8 Min. kochen und halbieren.", "Kartoffeln kochen und vierteln, Bohnen blanchieren.", "Salat auf einer Platte auslegen.", "Kartoffeln, Bohnen, Tomaten, Oliven, Thunfisch und Eier anrichten.", "Mit Vinaigrette beträufeln."]}
+  },
+  "15": {
+    "en": {"name": "Sole Meunière",
+      "ingredients": ["2 sole fillets", "Flour", "50 g butter", "1 lemon", "Parsley", "Salt and black pepper"],
+      "steps": ["Pat fish dry, season and dust lightly with flour.", "Heat butter over medium heat until foaming.", "Fry fillets 2–3 min per side until golden; remove.", "Brown the butter to hazelnut colour and add lemon juice.", "Pour over the fish and sprinkle with parsley."]},
+    "de": {"name": "Seezunge Müllerin",
+      "ingredients": ["2 Seezungenfilets", "Mehl", "50 g Butter", "1 Zitrone", "Petersilie", "Salz und schwarzer Pfeffer"],
+      "steps": ["Fisch trocken tupfen, würzen und leicht mehlieren.", "Butter bei mittlerer Hitze aufschäumen lassen.", "Filets je Seite 2–3 Min. goldbraun braten, herausnehmen.", "Butter nussbraun werden lassen, Zitronensaft zugeben.", "Über den Fisch geben und mit Petersilie bestreuen."]}
+  },
+  "16": {
+    "en": {"name": "Vietnamese Beef Pho",
+      "ingredients": ["1 kg beef bones", "200 g thinly sliced beef", "300 g rice noodles", "1 onion", "1 piece ginger", "Star anise, cinnamon, cloves", "3 tbsp fish sauce", "Thai basil, bean sprouts, lime"],
+      "steps": ["Blanch and rinse the bones.", "Char onion and ginger; toast the spices in a dry pan.", "Simmer everything in water for 90 min; season with fish sauce.", "Put cooked noodles in a bowl and top with raw beef slices.", "Pour over the boiling broth; serve with basil, sprouts and lime."]},
+    "de": {"name": "Vietnamesische Pho mit Rind",
+      "ingredients": ["1 kg Rinderknochen", "200 g dünn geschnittenes Rindfleisch", "300 g Reisbandnudeln", "1 Zwiebel", "1 Stück Ingwer", "Sternanis, Zimt, Nelken", "3 EL Fischsauce", "Thai-Basilikum, Sprossen, Limette"],
+      "steps": ["Knochen blanchieren und abspülen.", "Zwiebel und Ingwer anrösten, Gewürze trocken rösten.", "Alles 90 Min. in Wasser köcheln, mit Fischsauce würzen.", "Gekochte Nudeln in eine Schale geben, rohes Fleisch darauflegen.", "Mit kochender Brühe übergießen; mit Basilikum, Sprossen und Limette servieren."]}
+  },
+  "17": {
+    "en": {"name": "Fresh Shrimp Spring Rolls",
+      "ingredients": ["8 rice paper sheets", "8 shrimp", "100 g rice vermicelli", "Lettuce", "Mint and coriander", "½ cucumber", "Peanut dipping sauce"],
+      "steps": ["Cook and halve the shrimp; cook and cool the vermicelli.", "Cut cucumber into sticks; wash the herbs.", "Dip rice paper in warm water for 3 seconds.", "Layer lettuce, noodles, herbs, cucumber and shrimp.", "Roll tightly; serve with peanut or fish-sauce dip."]},
+    "de": {"name": "Frische Sommerrollen mit Garnelen",
+      "ingredients": ["8 Reispapierblätter", "8 Garnelen", "100 g Reisnudeln", "Salat", "Minze und Koriander", "½ Gurke", "Erdnuss-Dip"],
+      "steps": ["Garnelen garen und halbieren, Nudeln kochen und abschrecken.", "Gurke in Stifte schneiden, Kräuter waschen.", "Reispapier 3 Sek. in warmes Wasser tauchen.", "Salat, Nudeln, Kräuter, Gurke und Garnelen darauflegen.", "Fest aufrollen; mit Erdnuss- oder Fischsaucen-Dip servieren."]}
+  },
+  "18": {
+    "en": {"name": "Bánh Mì Sandwich",
+      "ingredients": ["2 short baguettes", "200 g pork or chicken", "½ carrot and ½ daikon", "3 tbsp rice vinegar", "1 tbsp sugar", "½ cucumber", "Coriander", "Mayonnaise"],
+      "steps": ["Julienne carrot and daikon; pickle in vinegar and sugar for 15 min.", "Marinate meat with fish sauce, garlic and sugar; pan-fry and slice.", "Toast the baguettes, split and spread with mayonnaise.", "Fill with meat, pickles, cucumber and coriander.", "Add chili slices for extra kick."]},
+    "de": {"name": "Bánh-Mì-Sandwich",
+      "ingredients": ["2 kurze Baguettes", "200 g Schwein oder Hähnchen", "½ Karotte und ½ Rettich", "3 EL Reisessig", "1 EL Zucker", "½ Gurke", "Koriander", "Mayonnaise"],
+      "steps": ["Karotte und Rettich in Streifen schneiden, 15 Min. in Essig und Zucker einlegen.", "Fleisch mit Fischsauce, Knoblauch und Zucker marinieren, braten und aufschneiden.", "Baguettes aufbacken, aufschneiden und mit Mayonnaise bestreichen.", "Mit Fleisch, Gemüse, Gurke und Koriander füllen.", "Nach Belieben Chili dazugeben."]}
+  },
+  "19": {
+    "en": {"name": "Bún Chả (Grilled Pork & Noodles)",
+      "ingredients": ["250 g ground pork", "150 g sliced pork belly", "200 g rice vermicelli", "3 tbsp fish sauce", "2 tbsp sugar", "1 lime", "Garlic and chili", "Lettuce and herbs"],
+      "steps": ["Marinate both meats with fish sauce, sugar and garlic for 20 min.", "Shape the mince into patties; grill or pan-fry with the belly slices.", "Make a dip with fish sauce, sugar, lime, warm water, garlic and chili.", "Cook and cool the noodles.", "Dip noodles in the sauce and eat with the pork and herbs."]},
+    "de": {"name": "Bún Chả (Gegrilltes Schwein mit Nudeln)",
+      "ingredients": ["250 g Schweinehack", "150 g Schweinebauch in Scheiben", "200 g Reisnudeln", "3 EL Fischsauce", "2 EL Zucker", "1 Limette", "Knoblauch und Chili", "Salat und Kräuter"],
+      "steps": ["Beide Fleischsorten 20 Min. mit Fischsauce, Zucker und Knoblauch marinieren.", "Hack zu Frikadellen formen und mit dem Bauch grillen oder braten.", "Dip aus Fischsauce, Zucker, Limette, warmem Wasser, Knoblauch und Chili anrühren.", "Nudeln kochen und abschrecken.", "Nudeln in den Dip tauchen, mit Fleisch und Kräutern essen."]}
+  },
+  "20": {
+    "en": {"name": "Caramelized Clay-pot Fish",
+      "ingredients": ["400 g catfish or sea bass", "2 tbsp sugar", "3 tbsp fish sauce", "200 ml coconut water", "Garlic and scallion", "Black pepper", "1 chili"],
+      "steps": ["Marinate fish with fish sauce, garlic and pepper for 15 min.", "Melt sugar in a clay pot to deep amber.", "Add fish and coat both sides in caramel.", "Pour in coconut water and simmer 25 min.", "Reduce until sticky; top with scallion and chili, serve with rice."]},
+    "de": {"name": "Karamellisierter Fisch aus dem Tontopf",
+      "ingredients": ["400 g Wels oder Wolfsbarsch", "2 EL Zucker", "3 EL Fischsauce", "200 ml Kokoswasser", "Knoblauch und Frühlingszwiebel", "Schwarzer Pfeffer", "1 Chili"],
+      "steps": ["Fisch 15 Min. mit Fischsauce, Knoblauch und Pfeffer marinieren.", "Zucker im Tontopf bernsteinfarben karamellisieren.", "Fisch zugeben und beidseitig im Karamell wenden.", "Kokoswasser zugießen und 25 Min. köcheln.", "Sirupartig einkochen, mit Frühlingszwiebel und Chili bestreuen, mit Reis servieren."]}
+  },
+  "21": {
+    "en": {"name": "Oyakodon (Chicken & Egg Bowl)",
+      "ingredients": ["1 chicken thigh", "2 eggs", "½ onion", "1 bowl rice", "100 ml dashi", "1.5 tbsp soy sauce", "1.5 tbsp mirin", "Mitsuba or scallion"],
+      "steps": ["Cut chicken into bite-size pieces; slice the onion.", "Bring dashi, soy sauce and mirin to a boil; add onion and chicken.", "Simmer 5 min until the chicken is cooked.", "Pour in beaten egg, cover for 30 seconds until half-set.", "Slide onto rice and garnish with scallion."]},
+    "de": {"name": "Oyakodon (Hähnchen-Ei-Reisschale)",
+      "ingredients": ["1 Hähnchenschenkel", "2 Eier", "½ Zwiebel", "1 Schale Reis", "100 ml Dashi", "1,5 EL Sojasauce", "1,5 EL Mirin", "Mitsuba oder Frühlingszwiebel"],
+      "steps": ["Hähnchen in mundgerechte Stücke, Zwiebel in Streifen schneiden.", "Dashi, Sojasauce und Mirin aufkochen, Zwiebel und Hähnchen zugeben.", "5 Min. köcheln, bis das Fleisch gar ist.", "Verquirlte Eier darübergießen, 30 Sek. zugedeckt stocken lassen.", "Auf den Reis gleiten lassen und garnieren."]}
+  },
+  "22": {
+    "en": {"name": "Teriyaki Chicken",
+      "ingredients": ["2 boneless chicken thighs", "2 tbsp soy sauce", "2 tbsp mirin", "2 tbsp sake", "1 tbsp sugar", "Sesame seeds"],
+      "steps": ["Prick the chicken skin with a fork.", "Start skin-side down in a cold pan; cook until golden and crisp.", "Flip, cook 3 min, and pour off excess fat.", "Add soy sauce, mirin, sake and sugar.", "Baste until thick and glossy; slice and sprinkle with sesame."]},
+    "de": {"name": "Teriyaki-Hähnchen",
+      "ingredients": ["2 entbeinte Hähnchenschenkel", "2 EL Sojasauce", "2 EL Mirin", "2 EL Sake", "1 EL Zucker", "Sesam"],
+      "steps": ["Haut mit einer Gabel einstechen.", "Mit der Haut nach unten in die kalte Pfanne legen und knusprig braten.", "Wenden, 3 Min. braten und überschüssiges Fett abgießen.", "Sojasauce, Mirin, Sake und Zucker zugeben.", "Unter Begießen glasieren, aufschneiden und mit Sesam bestreuen."]}
+  },
+  "23": {
+    "en": {"name": "Japanese Curry Rice",
+      "ingredients": ["300 g beef or chicken", "2 potatoes", "1 carrot", "2 onions", "½ box curry roux", "Cooked rice"],
+      "steps": ["Cut everything into chunks.", "Sauté onions until soft, add meat and brown.", "Add potatoes, carrot and water; simmer 20 min.", "Turn off the heat and stir in the curry roux until melted.", "Simmer 5 more min until thick; serve over rice."]},
+    "de": {"name": "Japanisches Curry mit Reis",
+      "ingredients": ["300 g Rind oder Hähnchen", "2 Kartoffeln", "1 Karotte", "2 Zwiebeln", "½ Packung Curry-Roux", "Gekochter Reis"],
+      "steps": ["Alles in Stücke schneiden.", "Zwiebeln glasig dünsten, Fleisch zugeben und anbraten.", "Kartoffeln, Karotte und Wasser zugeben, 20 Min. köcheln.", "Vom Herd nehmen und die Curry-Blöcke einrühren.", "Weitere 5 Min. sämig köcheln, über Reis servieren."]}
+  },
+  "24": {
+    "en": {"name": "Ginger Pork (Shōgayaki)",
+      "ingredients": ["250 g thin pork loin slices", "½ onion", "1 tbsp grated ginger", "2 tbsp soy sauce", "2 tbsp mirin", "1 tbsp sake", "Shredded cabbage"],
+      "steps": ["Mix ginger, soy sauce, mirin and sake.", "Marinate pork in half the sauce for 10 min.", "Fry the onion, then the pork until browned on both sides.", "Add the remaining sauce and reduce.", "Serve with shredded cabbage and rice."]},
+    "de": {"name": "Ingwer-Schweinefleisch (Shōgayaki)",
+      "ingredients": ["250 g dünne Schweinelende", "½ Zwiebel", "1 EL geriebener Ingwer", "2 EL Sojasauce", "2 EL Mirin", "1 EL Sake", "Fein geschnittener Weißkohl"],
+      "steps": ["Ingwer, Sojasauce, Mirin und Sake mischen.", "Fleisch 10 Min. in der Hälfte der Sauce marinieren.", "Zwiebel anbraten, dann das Fleisch beidseitig bräunen.", "Restliche Sauce zugeben und einkochen.", "Mit Kohl und Reis servieren."]}
+  },
+  "25": {
+    "en": {"name": "Chawanmushi (Savory Egg Custard)",
+      "ingredients": ["2 eggs", "300 ml dashi", "1 tsp light soy sauce", "1 tsp mirin", "4 shrimp", "2 shiitake", "2 slices kamaboko"],
+      "steps": ["Cool the dashi and mix with egg, soy sauce and mirin.", "Strain the mixture twice to remove bubbles.", "Place shrimp, shiitake and kamaboko in cups.", "Pour in the egg mixture and cover with cling film.", "Steam gently for 15 min until just set."]},
+    "de": {"name": "Chawanmushi (Herzhafter Eierstich)",
+      "ingredients": ["2 Eier", "300 ml Dashi", "1 TL helle Sojasauce", "1 TL Mirin", "4 Garnelen", "2 Shiitake", "2 Scheiben Kamaboko"],
+      "steps": ["Dashi abkühlen lassen und mit Ei, Sojasauce und Mirin verrühren.", "Masse zweimal durch ein Sieb streichen.", "Garnelen, Shiitake und Kamaboko in Tassen verteilen.", "Eiermasse eingießen und mit Folie abdecken.", "Bei sanfter Hitze 15 Min. dämpfen, bis sie gerade stockt."]}
+  },
+  "26": {
+    "en": {"name": "Spaghetti Carbonara",
+      "ingredients": ["200 g spaghetti", "100 g guanciale or bacon", "3 egg yolks", "1 whole egg", "50 g Pecorino", "Plenty of black pepper"],
+      "steps": ["Whisk yolks, egg, cheese and pepper into a sauce.", "Cut guanciale into strips and render over low heat.", "Cook pasta al dente; keep a cup of pasta water.", "Add pasta to the guanciale pan and take it off the heat.", "Stir in the egg sauce quickly, loosening with pasta water until silky."]},
+    "de": {"name": "Spaghetti Carbonara",
+      "ingredients": ["200 g Spaghetti", "100 g Guanciale oder Speck", "3 Eigelb", "1 ganzes Ei", "50 g Pecorino", "Reichlich schwarzer Pfeffer"],
+      "steps": ["Eigelb, Ei, Käse und Pfeffer zu einer Creme verrühren.", "Guanciale in Streifen schneiden und langsam auslassen.", "Pasta al dente kochen, eine Tasse Nudelwasser aufheben.", "Pasta in die Pfanne geben und vom Herd nehmen.", "Eiercreme rasch unterrühren, mit Nudelwasser cremig machen."]}
+  },
+  "27": {
+    "en": {"name": "Spaghetti al Pomodoro",
+      "ingredients": ["200 g spaghetti", "1 can tomatoes", "2 garlic cloves", "1 bunch fresh basil", "3 tbsp extra-virgin olive oil", "Parmesan"],
+      "steps": ["Gently fry sliced garlic in olive oil.", "Add crushed tomatoes and simmer 15 min.", "Cook spaghetti al dente.", "Toss pasta in the sauce with a splash of pasta water.", "Tear in basil and grate over Parmesan."]},
+    "de": {"name": "Spaghetti al Pomodoro",
+      "ingredients": ["200 g Spaghetti", "1 Dose Tomaten", "2 Knoblauchzehen", "1 Bund frisches Basilikum", "3 EL natives Olivenöl extra", "Parmesan"],
+      "steps": ["Knoblauchscheiben sanft in Olivenöl anbraten.", "Tomaten zerdrücken, zugeben und 15 Min. köcheln.", "Spaghetti al dente kochen.", "Pasta mit etwas Nudelwasser in der Sauce schwenken.", "Basilikum darüberzupfen, Parmesan darüberreiben."]}
+  },
+  "28": {
+    "en": {"name": "Mushroom Risotto",
+      "ingredients": ["200 g risotto rice", "250 g mixed mushrooms", "½ onion", "100 ml white wine", "800 ml hot chicken stock", "30 g butter", "50 g Parmesan"],
+      "steps": ["Sauté mushrooms and set aside; soften the chopped onion.", "Toast the rice until translucent, then add the wine.", "Add hot stock ladle by ladle, stirring constantly.", "After about 18 min, when tender but firm, return the mushrooms.", "Off the heat, beat in butter and Parmesan until creamy."]},
+    "de": {"name": "Pilzrisotto",
+      "ingredients": ["200 g Risottoreis", "250 g gemischte Pilze", "½ Zwiebel", "100 ml Weißwein", "800 ml heiße Hühnerbrühe", "30 g Butter", "50 g Parmesan"],
+      "steps": ["Pilze anbraten und beiseitestellen, Zwiebel glasig dünsten.", "Reis glasig anschwitzen, mit Wein ablöschen.", "Heiße Brühe kellenweise unter ständigem Rühren zugeben.", "Nach ca. 18 Min., wenn der Reis bissfest ist, Pilze unterheben.", "Vom Herd nehmen, Butter und Parmesan cremig einrühren."]}
+  },
+  "29": {
+    "en": {"name": "Pizza Margherita",
+      "ingredients": ["250 g bread flour", "3 g yeast", "160 ml warm water", "Tomato sauce", "150 g mozzarella", "Fresh basil", "Olive oil"],
+      "steps": ["Knead flour, yeast, salt and water into a smooth dough; rise 1 hour.", "Stretch into a round and spread with tomato sauce.", "Top with torn mozzarella.", "Bake at the oven's highest heat (about 250 °C) for 8–10 min.", "Add basil and a drizzle of olive oil."]},
+    "de": {"name": "Pizza Margherita",
+      "ingredients": ["250 g Weizenmehl Type 550", "3 g Hefe", "160 ml lauwarmes Wasser", "Tomatensauce", "150 g Mozzarella", "Frisches Basilikum", "Olivenöl"],
+      "steps": ["Mehl, Hefe, Salz und Wasser zu einem glatten Teig kneten, 1 Std. gehen lassen.", "Rund ausziehen und mit Tomatensauce bestreichen.", "Mit zerzupftem Mozzarella belegen.", "Bei höchster Ofentemperatur (ca. 250 °C) 8–10 Min. backen.", "Mit Basilikum belegen und mit Olivenöl beträufeln."]}
+  },
+  "30": {
+    "en": {"name": "Minestrone",
+      "ingredients": ["1 each onion, carrot, celery", "1 zucchini", "1 can cannellini beans", "1 can tomatoes", "80 g small pasta", "1 L vegetable stock", "Parmesan"],
+      "steps": ["Dice onion, carrot and celery; soften in olive oil.", "Add zucchini and tomatoes and stir.", "Pour in stock and simmer 20 min.", "Add beans and pasta; cook 10 more min.", "Serve drizzled with olive oil and topped with Parmesan."]},
+    "de": {"name": "Minestrone",
+      "ingredients": ["Je 1 Zwiebel, Karotte, Stange Sellerie", "1 Zucchini", "1 Dose weiße Bohnen", "1 Dose Tomaten", "80 g kleine Nudeln", "1 l Gemüsebrühe", "Parmesan"],
+      "steps": ["Zwiebel, Karotte und Sellerie würfeln und in Olivenöl andünsten.", "Zucchini und Tomaten zugeben.", "Mit Brühe aufgießen und 20 Min. köcheln.", "Bohnen und Nudeln zugeben, weitere 10 Min. kochen.", "Mit Olivenöl und Parmesan servieren."]}
+  }
+}

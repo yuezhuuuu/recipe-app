@@ -1,0 +1,11 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# 本地环境变量 / 密钥（以防万一，永远不提交）
+.env
+*.pem

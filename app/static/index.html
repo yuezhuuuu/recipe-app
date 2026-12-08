@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>一周食光 · 每日菜谱</title>
+<style>
+  :root {
+    --paper: #f5f2e9;
+    --card: #fffdf8;
+    --ink: #2e3b31;
+    --muted: #6f7b70;
+    --leaf: #4f7a58;
+    --sage: #a9c2a4;
+    --line: #e4dfd0;
+    --shadow: 0 1px 2px rgba(46, 59, 49, .05), 0 8px 24px rgba(46, 59, 49, .07);
+    --serif: "Songti SC", "Noto Serif SC", "Source Han Serif SC", Georgia, serif;
+    --sans: -apple-system, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: var(--sans);
+    color: var(--ink);
+    background:
+      radial-gradient(circle at 12% 8%, rgba(169, 194, 164, .35), transparent 38%),
+      radial-gradient(circle at 92% 18%, rgba(233, 214, 170, .35), transparent 32%),
+      var(--paper);
+    min-height: 100vh;
+    line-height: 1.6;
+  }
+  .wrap { max-width: 980px; margin: 0 auto; padding: 48px 24px 32px; }
+
+  .topbar { display: flex; justify-content: flex-end; margin: -24px 0 18px; }
+  .lang { display: inline-flex; background: var(--card); border: 1px solid var(--line); border-radius: 999px; padding: 3px; gap: 2px; }
+  .lang button {
+    font: inherit; font-size: 13px; color: var(--muted); background: none; border: 0;
+    border-radius: 999px; padding: 5px 12px; cursor: pointer; transition: background .2s, color .2s;
+  }
+  .lang button:hover { color: var(--leaf); }
+  .lang button[aria-pressed="true"] { background: var(--leaf); color: #fff; }
+
+  header { display: flex; justify-content: space-between; align-items: flex-end; gap: 16px; flex-wrap: wrap; margin-bottom: 28px; }
+  .eyebrow { font-size: 13px; letter-spacing: .12em; color: var(--leaf); margin: 0 0 6px; }
+  h1 { font-family: var(--serif); font-weight: 600; font-size: 40px; margin: 0; letter-spacing: .04em; }
+  .sub { color: var(--muted); margin: 6px 0 0; font-size: 15px; }
+  button.shuffle {
+    font: inherit; font-size: 14px; color: var(--leaf);
+    background: var(--card); border: 1px solid var(--sage); border-radius: 999px;
+    padding: 9px 18px; cursor: pointer; transition: background .2s, color .2s;
+  }
+  button.shuffle:hover { background: var(--leaf); color: #fff; border-color: var(--leaf); }
+
+  .notice { background: #eef3ea; border: 1px solid #d5e2d0; color: var(--leaf); border-radius: 12px; padding: 10px 16px; margin-bottom: 20px; font-size: 14px; }
+
+  .week { display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px; margin-bottom: 24px; }
+  .day {
+    text-align: left; font: inherit; color: inherit; cursor: pointer;
+    background: var(--card); border: 1px solid var(--line); border-radius: 16px;
+    padding: 14px 14px 12px; transition: transform .15s, border-color .15s, box-shadow .15s;
+  }
+  .day:hover { transform: translateY(-2px); box-shadow: var(--shadow); }
+  .day[aria-pressed="true"] { border-color: var(--leaf); box-shadow: 0 0 0 2px rgba(79, 122, 88, .18), var(--shadow); }
+  .day .dow { font-size: 13px; color: var(--muted); display: flex; justify-content: space-between; align-items: center; }
+  .day .today { font-size: 11px; color: #fff; background: var(--leaf); border-radius: 999px; padding: 1px 8px; }
+  .day .emoji { font-size: 30px; display: block; margin: 6px 0 2px; }
+  .day .dname { font-family: var(--serif); font-weight: 600; font-size: 16px; }
+
+  .tag { display: inline-block; font-size: 12px; border-radius: 999px; padding: 1px 10px; margin-top: 6px; color: #3d473e; }
+  .c-中餐 { background: #f5dccf; }
+  .c-韩餐 { background: #f3e5bd; }
+  .c-法餐 { background: #dfe4f1; }
+  .c-越南菜 { background: #d7ebd3; }
+  .c-日本菜 { background: #f3dde4; }
+  .c-意大利菜 { background: #eadfcb; }
+
+  .recipe { background: var(--card); border: 1px solid var(--line); border-radius: 22px; box-shadow: var(--shadow); padding: 32px; }
+  .r-head { display: flex; gap: 20px; align-items: center; border-bottom: 1px dashed var(--line); padding-bottom: 22px; margin-bottom: 22px; }
+  .r-emoji { font-size: 56px; width: 92px; height: 92px; display: grid; place-items: center; background: #eef3ea; border-radius: 50%; flex: none; }
+  .r-head h2 { font-family: var(--serif); font-size: 30px; margin: 0; font-weight: 600; }
+  .origin { color: var(--muted); font-style: italic; margin: 2px 0 0; }
+  .meta { display: flex; gap: 16px; flex-wrap: wrap; margin-top: 8px; font-size: 14px; color: var(--muted); align-items: center; }
+  .meta .tag { margin-top: 0; }
+
+  .cols { display: grid; grid-template-columns: 1fr 1.5fr; gap: 32px; }
+  h3 { font-family: var(--serif); font-size: 18px; margin: 0 0 12px; color: var(--leaf); font-weight: 600; }
+  ul.ing { list-style: none; padding: 0; margin: 0; }
+  ul.ing li { padding: 7px 0; border-bottom: 1px solid #efebdf; display: flex; gap: 10px; }
+  ul.ing li::before { content: "🌿"; font-size: 12px; line-height: 1.9; }
+  ol.steps { list-style: none; padding: 0; margin: 0; counter-reset: s; }
+  ol.steps li { counter-increment: s; display: flex; gap: 14px; padding: 8px 0; }
+  ol.steps li::before {
+    content: counter(s); flex: none; width: 26px; height: 26px; border-radius: 50%;
+    background: var(--leaf); color: #fff; font-size: 13px; display: grid; place-items: center; margin-top: 1px;
+  }
+
+  footer { text-align: center; color: var(--muted); font-size: 12px; margin-top: 28px; }
+  footer code { background: #ebe7da; border-radius: 6px; padding: 1px 6px; }
+
+  @media (max-width: 760px) {
+    .wrap { padding: 28px 16px; }
+    h1 { font-size: 32px; }
+    .week { grid-template-columns: repeat(5, 150px); overflow-x: auto; padding-bottom: 6px; }
+    .cols { grid-template-columns: 1fr; gap: 24px; }
+    .recipe { padding: 22px; }
+    .r-emoji { width: 72px; height: 72px; font-size: 42px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="topbar">
+    <div class="lang" role="group" aria-label="Language" id="lang">
+      <button type="button" data-lang="zh">中文</button>
+      <button type="button" data-lang="en">EN</button>
+      <button type="button" data-lang="de">DE</button>
+    </div>
+  </div>
+  <header>
+    <div>
+      <p class="eyebrow" id="range">本周菜单</p>
+      <h1 id="title">一周食光</h1>
+      <p class="sub" id="subtitle"></p>
+    </div>
+    <button class="shuffle" id="shuffle" type="button"></button>
+  </header>
+
+  <div class="notice" id="notice" hidden></div>
+  <nav class="week" id="week" aria-label="周一到周五菜单"></nav>
+  <article class="recipe" id="recipe" aria-live="polite"></article>
+
+  <footer><span id="servedBy"></span> <code id="pod">…</code> <span id="verLabel"></span> <code id="ver">…</code></footer>
+</div>
+
+<script>
+const I18N = {
+  zh: { locale: "zh-CN", title: "一周食光", subtitle: "六国风味，三十道家常菜，周一到周五每天一道。",
+        shuffle: "🎲 换一组菜单", thisWeek: "本周菜单", nextWeek: "下周菜单", today: "今天",
+        weekend: "今天是周末，好好休息 🌤 先看看下周吃什么吧。",
+        ingredients: "食材", steps: "做法", minutes: n => `⏱ 约 ${n} 分钟`, difficulty: d => `🍃 难度：${d}`,
+        servedBy: "本页由 Pod", version: "提供 · 版本",
+        cuisine: {}, level: {} },
+  en: { locale: "en-GB", title: "A Week at the Table", subtitle: "Six cuisines, thirty home-style dishes — one for each weekday.",
+        shuffle: "🎲 Shuffle menu", thisWeek: "This week", nextWeek: "Next week", today: "Today",
+        weekend: "It's the weekend — relax 🌤 Here's what's cooking next week.",
+        ingredients: "Ingredients", steps: "Method", minutes: n => `⏱ ~${n} min`, difficulty: d => `🍃 ${d}`,
+        servedBy: "Served by pod", version: "· version",
+        cuisine: { "中餐": "Chinese", "韩餐": "Korean", "法餐": "French", "越南菜": "Vietnamese", "日本菜": "Japanese", "意大利菜": "Italian" },
+        level: { "简单": "Easy", "中等": "Medium", "较难": "Challenging" } },
+  de: { locale: "de-DE", title: "Eine Woche am Tisch", subtitle: "Sechs Küchen, dreißig Hausrezepte – eines für jeden Werktag.",
+        shuffle: "🎲 Neu mischen", thisWeek: "Diese Woche", nextWeek: "Nächste Woche", today: "Heute",
+        weekend: "Es ist Wochenende – entspann dich 🌤 Hier ist der Plan für nächste Woche.",
+        ingredients: "Zutaten", steps: "Zubereitung", minutes: n => `⏱ ca. ${n} Min.`, difficulty: d => `🍃 ${d}`,
+        servedBy: "Bereitgestellt von Pod", version: "· Version",
+        cuisine: { "中餐": "Chinesisch", "韩餐": "Koreanisch", "法餐": "Französisch", "越南菜": "Vietnamesisch", "日本菜": "Japanisch", "意大利菜": "Italienisch" },
+        level: { "简单": "Einfach", "中等": "Mittel", "较难": "Anspruchsvoll" } },
+};
+let recipes = [], plan = [], selected = 0, shuffleCount = 0, monday;
+let lang = localStorage.getItem("lang")
+  || ({ zh: "zh", en: "en", de: "de" })[navigator.language.slice(0, 2)] || "zh";
+const T = () => I18N[lang];
+// 取当前语言的菜名 / 食材 / 做法；中文是原始字段，英文德文在 r.en / r.de
+const loc = r => (lang === "zh" ? r : { ...r, ...r[lang] });
+const cuisineName = c => T().cuisine[c] || c;
+const levelName = d => T().level[d] || d;
+
+// 可复现的随机数：同一周、同一次"换一换"得到相同菜单
+function seededRandom(seed) {
+  return function () {
+    seed |= 0; seed = seed + 0x6D2B79F5 | 0;
+    let t = Math.imul(seed ^ seed >>> 15, 1 | seed);
+    t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t;
+    return ((t ^ t >>> 14) >>> 0) / 4294967296;
+  };
+}
+function hash(str) { let h = 2166136261; for (const c of str) h = Math.imul(h ^ c.charCodeAt(0), 16777619); return h; }
+function shuffle(arr, rand) { const a = [...arr]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(rand() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
+function fmt(d) { return d.toLocaleDateString(T().locale, { month: "short", day: "numeric" }); }
+function dowName(d) { return d.toLocaleDateString(T().locale, { weekday: lang === "zh" ? "short" : "long" }); }
+
+function weekInfo() {
+  const now = new Date(); now.setHours(0, 0, 0, 0);
+  const day = now.getDay();                 // 0=周日 … 6=周六
+  const weekend = day === 0 || day === 6;
+  const mon = new Date(now);
+  mon.setDate(now.getDate() - ((day + 6) % 7) + (weekend ? 7 : 0));  // 周末展示下周
+  return { mon, weekend, todayIdx: weekend ? -1 : day - 1 };
+}
+
+// 选 5 种不同菜系，每种随机一道菜
+function buildPlan() {
+  const rand = seededRandom(hash(monday.toDateString() + "#" + shuffleCount));
+  const cuisines = shuffle([...new Set(recipes.map(r => r.cuisine))], rand).slice(0, 5);
+  return cuisines.map(c => { const pool = recipes.filter(r => r.cuisine === c); return pool[Math.floor(rand() * pool.length)]; });
+}
+
+function el(tag, attrs = {}, ...children) {
+  const e = document.createElement(tag);
+  for (const [k, v] of Object.entries(attrs)) k === "class" ? e.className = v : e.setAttribute(k, v);
+  for (const c of children) e.append(c);
+  return e;
+}
+
+function renderWeek(todayIdx) {
+  const week = document.getElementById("week");
+  week.replaceChildren(...plan.map((r, i) => {
+    const d = new Date(monday); d.setDate(monday.getDate() + i);
+    const dow = el("span", { class: "dow" }, `${dowName(d)} · ${fmt(d)}`);
+    if (i === todayIdx) dow.append(el("span", { class: "today" }, T().today));
+    const btn = el("button", { class: "day", type: "button", "aria-pressed": String(i === selected) },
+      dow, el("span", { class: "emoji" }, r.emoji), el("span", { class: "dname" }, loc(r).name), el("br"),
+      el("span", { class: `tag c-${r.cuisine}` }, cuisineName(r.cuisine)));
+    btn.onclick = () => { selected = i; renderWeek(todayIdx); renderRecipe(); };
+    return btn;
+  }));
+}
+
+function renderRecipe() {
+  const r = loc(plan[selected]);
+  document.getElementById("recipe").replaceChildren(
+    el("div", { class: "r-head" },
+      el("div", { class: "r-emoji" }, r.emoji),
+      el("div", {},
+        el("h2", {}, r.name),
+        el("p", { class: "origin" }, r.origin),
+        el("div", { class: "meta" },
+          el("span", { class: `tag c-${r.cuisine}` }, cuisineName(r.cuisine)),
+          el("span", {}, T().minutes(r.time)),
+          el("span", {}, T().difficulty(levelName(r.difficulty)))))),
+    el("div", { class: "cols" },
+      el("section", {}, el("h3", {}, T().ingredients), el("ul", { class: "ing" }, ...r.ingredients.map(x => el("li", {}, x)))),
+      el("section", {}, el("h3", {}, T().steps), el("ol", { class: "steps" }, ...r.steps.map(x => el("li", {}, x))))));
+}
+
+function render() {
+  const { mon, weekend, todayIdx } = weekInfo();
+  monday = mon;
+  plan = buildPlan();
+  const fri = new Date(mon); fri.setDate(mon.getDate() + 4);
+  document.documentElement.lang = T().locale;
+  document.title = `${T().title} · ${lang === "zh" ? "每日菜谱" : lang === "de" ? "Rezepte" : "Recipes"}`;
+  document.getElementById("title").textContent = T().title;
+  document.getElementById("subtitle").textContent = T().subtitle;
+  document.getElementById("shuffle").textContent = T().shuffle;
+  document.getElementById("servedBy").textContent = T().servedBy;
+  document.getElementById("verLabel").textContent = T().version;
+  document.querySelectorAll("#lang button").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.lang === lang)));
+  document.getElementById("range").textContent = `${weekend ? T().nextWeek : T().thisWeek} · ${fmt(mon)} — ${fmt(fri)}`;
+  const notice = document.getElementById("notice");
+  notice.hidden = !weekend;
+  notice.textContent = T().weekend;
+  renderWeek(todayIdx);
+  renderRecipe();
+}
+
+document.getElementById("shuffle").onclick = () => { shuffleCount++; render(); };
+document.querySelectorAll("#lang button").forEach(b => b.onclick = () => {
+  lang = b.dataset.lang; localStorage.setItem("lang", lang); render();   // 只换语言，菜单不变
+});
+
+(async () => {
+  recipes = await (await fetch("/api/recipes")).json();
+  selected = Math.max(weekInfo().todayIdx, 0);
+  render();
+  const info = await (await fetch("/api/info")).json();
+  document.getElementById("pod").textContent = info.pod;
+  document.getElementById("ver").textContent = info.version;
+})();
+</script>
+</body>
+</html>
